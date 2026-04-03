@@ -135,18 +135,10 @@ motor-dc-ui/
 ├── requirements.txt            (Python dependencies)
 ├── motor_dc_ui.spec            (PyInstaller configuration)
 │
-├── README.md                   (This file)
+├── README.md                   (This file - overview and setup)
+├── BUILD_GUIDE.md              (Complete build instructions)
+├── WINDOWS_BUILD_GUIDE.md      (Windows-specific build guide)
 ├── .gitignore                  (Git ignore rules)
-├── START_HERE.md               (Getting started guide)
-├── QUICK_REFERENCE.md          (Quick reference card)
-├── RUNNING_THE_APP.md          (How to run)
-├── BUILD_GUIDE.md              (Complete build guide)
-├── WINDOWS_BUILD_GUIDE.md      (Windows-specific guide)
-├── HIDDEN_LAUNCH_GUIDE.md      (Running without terminal)
-├── HIDDEN_TERMINAL_SUMMARY.md  (Technical details)
-├── EXECUTABLES_README.md       (Executive summary)
-├── COMPLETION_SUMMARY.md       (Project summary)
-├── DOCUMENTATION_INDEX.md      (Documentation map)
 │
 └── dist/                       (Executables - built via scripts)
     └── MotorDC_UI/
@@ -306,20 +298,16 @@ Created for PASC (Process and Analysis of Control Systems) course
 
 ## Documentation
 
-- **START_HERE.md** - Project overview and getting started
-- **QUICK_REFERENCE.md** - Quick reference card
-- **RUNNING_THE_APP.md** - How to run the application
-- **BUILD_GUIDE.md** - Complete build instructions
+- **README.md** - This file (overview, setup, usage)
+- **BUILD_GUIDE.md** - Complete build instructions for both platforms
 - **WINDOWS_BUILD_GUIDE.md** - Windows-specific build guide
-- **HIDDEN_LAUNCH_GUIDE.md** - Running without terminal
-- **DOCUMENTATION_INDEX.md** - Complete documentation index
 
 ---
 
 ## Support
 
 For issues or questions:
-1. Check the documentation files above
+1. Check the build guides (BUILD_GUIDE.md, WINDOWS_BUILD_GUIDE.md)
 2. Review [TROUBLESHOOTING section](#troubleshooting)
 3. Check [GitHub Issues](https://github.com/yourusername/motor-dc-ui/issues)
 
