@@ -1,0 +1,47 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+*.egg-info/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MacOS specific
+.AppleDouble
+.LSOverride
+._*
+
+# Build outputs (commented - keep dist in repo to avoid rebuild)
+# dist/
+# *.spec
+
+# Local config
+.env
+local_settings.py
+
+# Python egg files
+dist/
+build/
+*.egg-info/
