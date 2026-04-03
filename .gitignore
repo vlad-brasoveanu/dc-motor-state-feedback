@@ -45,3 +45,9 @@ local_settings.py
 dist/
 build/
 *.egg-info/
+
+# Documentation (keep only essential files)
+*.md
+!README.md
+!BUILD_GUIDE.md
+!WINDOWS_BUILD_GUIDE.md
